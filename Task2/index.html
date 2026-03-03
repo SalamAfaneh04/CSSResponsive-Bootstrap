@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="topnav">
+        <div class="left">
+            <span>☰</span>
+            <span>⋮</span>
+            <span style="font-weight: 800; font-size: 1.2rem;">Dashboard</span>
+        </div>
+        <div class="right">
+            <input type="text" placeholder="🔍 Search">
+            <img src="profile.png" alt="Profile" style="width: 35px; height: 35px; border-radius: 50%; background: #eee;">
+        </div>
+    </nav>
+
+    <div class="container">
+        <aside>
+            <h3>💻 Dashboard</h3>
+            <h3>📈 Analytics</h3>
+            <h3>📩 Message</h3>
+            <h3>⚙ Settings</h3>
+        </aside>
+
+        <main>
+            <div class="card-container">
+                <div class="card">
+                    <div class="icon-box">💻</div>
+                    <div class="card-content">
+                        <span class="card-value">$7,500</span>
+                        <span class="card-label">Total Sales</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="icon-box">📩</div>
+                    <div class="card-content">
+                        <span class="card-value">1,250</span>
+                        <span class="card-label">New Users</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="icon-box">📈</div>
+                    <div class="card-content">
+                        <span class="card-value">3,200</span>
+                        <span class="card-label">Total Orders</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="icon-box">🎧</div>
+                    <div class="card-content">
+                        <span class="card-value">50</span>
+                        <span class="card-label">Support Tickets</span>
+                    </div>
+                </div>
+            </div>
+
+            <section class="table-container">
+                <h3>Recent Transactions</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Status</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#10001</td>
+                            <td>John Doe</td>
+                            <td><span class="status paid">Paid</span></td>
+                            <td>$120.00</td>
+                        </tr>
+                        <tr>
+                            <td>#10002</td>
+                            <td>Jane Smith</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td>$75.00</td>
+                        </tr>
+                        <tr>
+                            <td>#10003</td>
+                            <td>Mike Johnson</td>
+                            <td><span class="status paid">Paid</span></td>
+                            <td>$45.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        This Page Created By Salam
+    </footer>
+
+</body>
+</html>
