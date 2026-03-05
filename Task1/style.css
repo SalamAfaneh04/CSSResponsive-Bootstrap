@@ -1,0 +1,147 @@
+nav img{
+    width: 100px;
+    height: 50px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+}
+.navbar span{
+    margin: 5px 10px;
+}
+body{
+    margin: 0;
+}
+
+.header{
+    background-image: url(backgImg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 150px;
+    text-align: center;
+    color: black;
+    padding-top: 10px;
+}
+.header input{
+    background-color: rgb(146, 201, 253);
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 10px;
+}
+.service{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media screen and (min-width : 993px) {
+    .cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:10px;
+    }
+    .aboutUs{
+    display: flex;
+    padding: 0px 10px;
+    align-items: center;
+    }  
+    .aboutUs img{
+        width: 50%;
+        margin-right: 10px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    
+    .aboutUs{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 10px;
+    align-items: center;
+    text-align: center;
+    }  
+    .aboutUs img{
+        width: 100%;
+        max-width: 400px;
+        margin-right: 10px;
+        height: 200px;
+    }
+     .cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:10px;
+    }
+    
+}
+
+@media screen and (max-width: 576px){
+    nav {
+        flex-direction: column;
+        height: 100px;
+        padding: 10px 0;
+    }
+    .navbar {
+        flex-direction: column; 
+        align-items: center;
+        width: 100%;
+    }
+    .navbar span {
+        margin: 8px 0;
+    }
+     .cards{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap:10px;
+    }
+    .aboutUs{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 10px;
+    }  
+
+    .header {
+        height: auto;
+        padding: 40px 20px;
+    }
+    .aboutUs img {
+        height: auto;
+        width: 100%;
+        margin-right: 10px;
+
+    }
+    body{
+        display: flex;
+        
+    }
+    
+}
+
+.card{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 5px;
+    text-align: center;
+    box-shadow: 5px 5px 10px;
+    margin: 10px 0px;
+
+}
+
+
+
+footer{
+    position: relative;
+    bottom: 0px;
+    text-align: center;
+    background-color: rgb(163, 182, 176);
+    padding: 2px;
+    margin-top: 10px;
+}
