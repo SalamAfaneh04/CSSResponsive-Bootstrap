@@ -1,0 +1,43 @@
+.form{
+    margin-left: 40%;
+}
+
+body{
+    background-color: rgb(101, 183, 237);
+}
+form{
+    background-color: white;
+    padding: 30px;
+    margin-top: 10%;
+    height: 350px;
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.name{
+    width: 270px;
+    padding: 3px;
+    margin-left: 5px;
+}
+.name2{
+    width: 125px;
+    padding: 3px;
+    margin: 0px 5px;
+}
+
+.btn{
+    background-color: rgb(101, 183, 237);
+    border: 0px;
+    padding: 5px 10px;
+    color: white;
+}
+
+.checkBox{
+    font-size: 15px;
+    color: rgb(120, 120, 120);
+}
+
+.checkBox span {
+    color: rgb(101, 183, 237);
+    font-size: 15px;
+}
